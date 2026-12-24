@@ -1,7 +1,7 @@
 # CVE-2026-153512
 This repository documents the vulnerability details and exploit for [Redactror JS](https://imperavi.com/redactor/) 4 and prior versions.
 This vulnerability is discovered and reported by Anurag Mondal (7Ragnarok7).
-The [CVE-2026-153512](https://www.cve.org/CVERecord?id=CVE-2026-153512) identifier has been assigned to this vulnerability.
+The [CVE-2026-153512](https://www.cve.org/CVERecord?id=CVE-2026-153512) identifier has been assigned to this vulnerability. The library fails to sanitize tags, attributes, and event handlers, which allows JavaScript execution within the editor.
 
 *Note: This vulnerability also affects Redactor JS 3. The POC for exploiting Redactor JS 3 can be found at: https://7ragnarok7.github.io/CVE-2026-153512/*
 
