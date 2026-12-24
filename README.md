@@ -1,5 +1,9 @@
 # Redactor JS 4 XSS
 This repository documents the vulnerability details and exploit for [Redactror JS](https://imperavi.com/redactor/) 4 and prior versions.
+This vulnerability is discovered and reported by Anurag Mondal (7Ragnarok7).
+The [CVE-2026-153512](https://www.cve.org/CVERecord?id=CVE-2026-153512) identifier has been assigned to this vulnerability.
+
+*Note: This vulnerability also affects Redactor JS 3. The POC for exploiting Redactor JS 3 can be found at: https://7ragnarok7.github.io/CVE-2026-153512/*
 
 ## Metrics
 - [CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')](https://cwe.mitre.org/data/definitions/79.html)
@@ -12,7 +16,7 @@ This Proof of Concept (POC) demonstrates the exploitation of an XSS vulnerabilit
 1. **Redactor JS (version <= 4.\*.\*)**: <https://imperavi.com/redactor/examples/initialization/base-example/>
 
 ## Reproduction Steps
-This vulnerability can be tested using the latest version of Redactor JS 4 instance present [here](https://imperavi.com/redactor/examples/initialization/base-example/).
+This vulnerability can be tested using the latest version of Redactor JS 4 example instance present at [Imperavi's Website](https://imperavi.com/redactor/examples/initialization/base-example/).
 
 To test this vulnerability using Redactor JS 3 instead, navigate [here](https://7ragnarok7.github.io/Redactor-JS-3-XSS/demo/).
 
@@ -51,3 +55,6 @@ Update to the latest version.
 - <https://imperavi.com/redactor/>
 - <https://imperavi.com/redactor/examples/initialization/base-example/>
 - <https://7ragnarok7.github.io/Redactor-JS-3-XSS/>
+- <https://7ragnarok7.github.io/Redactor-JS-4-XSS/>
+- <https://7ragnarok7.github.io/CVE-2026-153512/>
+- <https://www.cve.org/CVERecord?id=CVE-2026-153512/>
