@@ -1,4 +1,4 @@
-# Redactor JS 4 XSS
+# CVE-2026-153512
 This repository documents the vulnerability details and exploit for [Redactror JS](https://imperavi.com/redactor/) 4 and prior versions.
 This vulnerability is discovered and reported by Anurag Mondal (7Ragnarok7).
 The [CVE-2026-153512](https://www.cve.org/CVERecord?id=CVE-2026-153512) identifier has been assigned to this vulnerability.
